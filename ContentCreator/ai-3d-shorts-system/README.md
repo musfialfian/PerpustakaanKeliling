@@ -1,23 +1,3 @@
-PerpustakaanKeliling/
-└── ai-3d-shorts-system/
-    ├── README.md
-    ├── notebooklm-prompts/
-    │   ├── 01-hooks-and-script-patterns.md
-    │   ├── 02-prompt-techniques.md
-    │   └── 03-fact-vault-research.md
-    └── gemini-skills/
-        ├── write-video-script/
-        │   ├── SKILL.md
-        │   └── fallback-patterns.md
-        ├── write-scene-prompts/
-        │   ├── SKILL.md
-        │   ├── composition-rules.md
-        │   └── style-bible.md
-        └── write-camera-video-prompts/
-            ├── SKILL.md
-            ├── editing-guide.md
-            └── motion-library.md
-
 # 🎬 AI 3D Shorts Production System (NotebookLM + Gemini Skills)
 
 Sistem produksi terstruktur untuk membuat video pendek animasi 3D semi-realistis (*explainer shorts*) menggunakan **NotebookLM**, **Gemini Skills**, **Google Flow** (`Nano Banana 2.1`, `Veo 3.1 Lite`, `Omni Flash 1.2`), dan **ElevenLabs**.
