@@ -1,6 +1,6 @@
 # AI 3D Shorts System
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SqhlcILbZ1s?si=daGcTnjxEMYurkRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+https://youtu.be/SqhlcILbZ1s?si=zaobqxyh4z-cGoGq
 
 Sistem produksi terstruktur untuk membuat video pendek animasi 3D semi-realistis (*explainer shorts* berdurasi ~40 detik dari 5 adegan x 8 detik) dengan konsistensi karakter, latar, dan transisi antar klip menggunakan **NotebookLM**, **Gemini Skills**, **ElevenLabs**, dan **Google Flow**.
 
